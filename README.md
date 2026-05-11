@@ -1,5 +1,3 @@
-# Save README.md file
-readme_content = """
 # 🏦 Loan Approval Prediction App
 
 A complete **End-to-End Machine Learning Project** using the [Loan Prediction Dataset (Kaggle)](https://www.kaggle.com/datasets/ninzaami/loan-predication) to predict whether a loan application will be approved or rejected.
@@ -16,18 +14,18 @@ Built with:
 
 This project walks through the **full ML lifecycle**:
 
-1. **Data Loading & Inspection**  
-2. **Data Cleaning** (missing values, data types)  
-3. **EDA** (countplots, histograms, correlations)  
-4. **Feature Encoding** (binary mapping, one-hot encoding)  
-5. **Feature Scaling** (only continuous numeric columns)  
-6. **Train/Test Split**  
-7. **Model Training** (Logistic Regression, Random Forest)  
-8. **Evaluation** (Accuracy, Precision, Recall, F1-score, ROC-AUC, Confusion Matrix)  
-9. **Hyperparameter Tuning** (GridSearchCV)  
-10. **Saving Artifacts** (model, scaler, feature columns, numeric columns)  
-11. **Streamlit App** (form → prediction: “Loan Approved” or “Loan Rejected”)  
-12. **Project Documentation & GitHub Setup**  
+1. **Data Loading & Inspection**
+2. **Data Cleaning** (missing values, data types)
+3. **EDA** (countplots, histograms, correlations)
+4. **Feature Encoding** (binary mapping, one-hot encoding)
+5. **Feature Scaling** (only continuous numeric columns)
+6. **Train/Test Split**
+7. **Model Training** (Logistic Regression, Random Forest)
+8. **Evaluation** (Accuracy, Precision, Recall, F1-score, ROC-AUC, Confusion Matrix)
+9. **Hyperparameter Tuning** (GridSearchCV)
+10. **Saving Artifacts** (model, scaler, feature columns, numeric columns)
+11. **Streamlit App** (form → prediction: "Loan Approved" or "Loan Rejected")
+12. **Project Documentation & GitHub Setup**
 
 ---
 
@@ -46,7 +44,8 @@ This project walks through the **full ML lifecycle**:
 
 ## 📂 Project Structure
 
-loan-approval/
+```
+ml-loan-approval/
 │
 ├── data/
 │   ├── raw/                 # Original dataset (CSV from Kaggle)
@@ -66,26 +65,35 @@ loan-approval/
 │
 ├── requirements.txt         # Dependencies
 └── README.md                # Project documentation
+```
 
 ---
 
 ## 🚀 How to Run
 
 ### 1️⃣ Clone the repo
+```bash
 git clone <your-repo-link>
-cd loan-approval
+cd ml-loan-approval
+```
 
 ### 2️⃣ Create & activate virtual environment
-python -m venv .venv
-.\\.venv\\Scripts\\Activate.ps1   # Windows PowerShell
-# or
+```bash
+python3 -m venv .venv
 source .venv/bin/activate      # macOS/Linux
+# or
+.\\.venv\\Scripts\\Activate.ps1   # Windows PowerShell
+```
 
 ### 3️⃣ Install dependencies
+```bash
 pip install -r requirements.txt
+```
 
 ### 4️⃣ Run the Streamlit app
+```bash
 streamlit run app/app.py
+```
 
 ---
 
@@ -145,9 +153,3 @@ streamlit run app/app.py
 
 ## 📜 License
 This project is for educational purposes.
-"""
-
-with open("README.md", "w", encoding="utf-8") as f:
-    f.write(readme_content)
-
-print("README.md file created.")
